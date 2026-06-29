@@ -1,0 +1,8 @@
+# macOS Finder metadata
+.DS_Store
+
+# Claude Code local config (preview server, permissions)
+.claude/
+
+# Internal docs — keep local, don't deploy to Netlify
+CLAUDE.md
